@@ -3,18 +3,18 @@
   "app": "daedalus",
   "artifact": "desktop",
   "channel": "stable",
-  "sequence": 1,
+  "sequence": 2,
   "release": {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "rollout_percent": 100,
     "required": false,
-    "notes": "DAEDALUS 0.1.1: independent signed updates, stable and preview channels, update status in Settings.",
+    "notes": "DAEDALUS 0.1.2: rebuilt stable release with contributor credits and documentation updates.",
     "targets": {
       "windows-x64-zst": {
-        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.1-stable/DAEDALUS-0.1.1-windows-x64.tar.zst",
-        "size": 224956249,
-        "sha256": "037d834d4d6c983595d1ca55963e92f1283bec03e127846dd8f0fddb3891e57e",
-        "signature": "PMD/woFbXHjxZfsJqtgkyN/pYJ8l4G/V9uO1M86RSORpORRxWzjX8b4Ogjr9unar/f6pV0qFtISV7vsbfr4xCQ=="
+        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.2-stable/DAEDALUS-0.1.2-windows-x64.tar.zst",
+        "size": 224890274,
+        "sha256": "03928ede6479ef25abcf7d0ca7317572d1ace62f12bce9cb1666c794c4554eb7",
+        "signature": "nJQWDyHVkdaYhz9M4W0juO0RM+It7L+Q38sEDRC3nUFDV/fXHoXapkYwtuY7ONjgAu70lLNW2sA1dYtjTcXdBw=="
       }
     }
   }
