@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "app": "daedalus",
+  "artifact": "desktop",
+  "channel": "preview",
+  "sequence": 1,
+  "release": {
+    "version": "0.1.2",
+    "rollout_percent": 100,
+    "required": false,
+    "notes": "DAEDALUS Preview 0.1.2: signed preview test release for end-to-end auto-update verification (Windows target key windows-x64-zst, updated bundled CLI).",
+    "targets": {
+      "windows-x64-zst": {
+        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.2-preview/DAEDALUS-Preview-0.1.2-windows-x64.tar.zst",
+        "size": 229287029,
+        "sha256": "7ade0ab8554941ce69432a78cb01aa1d1a359c3b411c4c9460117dfff9c93942",
+        "signature": "yf/Bh4PsvnYtfbAm3R4s8dAJVxYXIjSmmEmnHH+l95BQWez6+QFDIxOK5MATQ2B3JRpfX2YJpIqydkOGULF+Cw=="
+      }
+    }
+  }
+}
