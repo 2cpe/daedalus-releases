@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "app": "daedalus",
+  "artifact": "desktop",
+  "channel": "stable",
+  "sequence": 1,
+  "release": {
+    "version": "0.1.1",
+    "rollout_percent": 100,
+    "required": false,
+    "notes": "DAEDALUS 0.1.1: independent signed updates, stable and preview channels, update status in Settings.",
+    "targets": {
+      "windows-x86_64": {
+        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.1-stable/DAEDALUS-0.1.1-windows-x64.tar.zst",
+        "size": 224956249,
+        "sha256": "037d834d4d6c983595d1ca55963e92f1283bec03e127846dd8f0fddb3891e57e",
+        "signature": "Mko0NQ1sx2BWEn+RWnVY7oi6h6VO6GIgqvtgVToA7uApuNeDu+z+MyI4cuPlcyo9fbYO4ji6KPbzrBZMGQJ1Bw=="
+      }
+    }
+  }
+}
