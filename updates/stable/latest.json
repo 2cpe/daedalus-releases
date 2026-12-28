@@ -10,11 +10,11 @@
     "required": false,
     "notes": "DAEDALUS 0.1.1: independent signed updates, stable and preview channels, update status in Settings.",
     "targets": {
-      "windows-x86_64": {
+      "windows-x64-zst": {
         "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.1-stable/DAEDALUS-0.1.1-windows-x64.tar.zst",
         "size": 224956249,
         "sha256": "037d834d4d6c983595d1ca55963e92f1283bec03e127846dd8f0fddb3891e57e",
-        "signature": "Mko0NQ1sx2BWEn+RWnVY7oi6h6VO6GIgqvtgVToA7uApuNeDu+z+MyI4cuPlcyo9fbYO4ji6KPbzrBZMGQJ1Bw=="
+        "signature": "PMD/woFbXHjxZfsJqtgkyN/pYJ8l4G/V9uO1M86RSORpORRxWzjX8b4Ogjr9unar/f6pV0qFtISV7vsbfr4xCQ=="
       }
     }
   }
