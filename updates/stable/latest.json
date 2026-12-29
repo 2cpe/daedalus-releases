@@ -3,18 +3,18 @@
   "app": "daedalus",
   "artifact": "desktop",
   "channel": "stable",
-  "sequence": 5,
+  "sequence": 6,
   "release": {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "rollout_percent": 100,
     "required": false,
-    "notes": "DAEDALUS 0.1.5: Auto JB presets are now user-created only (legacy auto-seeded presets migrate away); updater toasts fully branded; update checks bypass Network Shield WARP/Tor routing.",
+    "notes": "DAEDALUS 0.1.6: reworked Auto JB preset management with + Add New, Create Preset, Rename, Save Instructions and Delete; Default stays separate. Includes 0.1.5 updater branding, Network Shield update bypass and user-created preset fix.",
     "targets": {
       "windows-x64-zst": {
-        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.5-stable/DAEDALUS-0.1.5-windows-x64.tar.zst",
-        "size": 224900929,
-        "sha256": "4b0a8e23de3ad70e09a956e83f845a5c397056317e80b75ab121fac3ee01c646",
-        "signature": "u63K9e37RKuiFZHYofyHE/Y90CI9JpkvjHwPvVG4K1IT2Lt6bclYLETdVkiOZ/cofcPMp94oKPBdTI77FuaACA=="
+        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.6-stable/DAEDALUS-0.1.6-windows-x64.tar.zst",
+        "size": 224902682,
+        "sha256": "3542f7b0c65974a1808507e402fd8b9f4bf113bd2c7e42b11a74d56c8d5d8b72",
+        "signature": "GZUWCaOw2G3hkij8U4wCnnfJNNk74nlOHXLKiqvmLZ2yRaGHbPJ4Mdv4QY68gADCZRzfY+2bAWSNBs8oD2ohBg=="
       }
     }
   }
