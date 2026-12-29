@@ -3,18 +3,18 @@
   "app": "daedalus",
   "artifact": "desktop",
   "channel": "stable",
-  "sequence": 2,
+  "sequence": 3,
   "release": {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "rollout_percent": 100,
     "required": false,
-    "notes": "DAEDALUS 0.1.2: rebuilt stable release with contributor credits and documentation updates.",
+    "notes": "DAEDALUS 0.1.3: fixed the updater being disabled for installed builds. In-app updates are now enabled and this release also includes the contributor credits and documentation updates from 0.1.2.",
     "targets": {
       "windows-x64-zst": {
-        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.2-stable/DAEDALUS-0.1.2-windows-x64.tar.zst",
-        "size": 224890274,
-        "sha256": "03928ede6479ef25abcf7d0ca7317572d1ace62f12bce9cb1666c794c4554eb7",
-        "signature": "nJQWDyHVkdaYhz9M4W0juO0RM+It7L+Q38sEDRC3nUFDV/fXHoXapkYwtuY7ONjgAu70lLNW2sA1dYtjTcXdBw=="
+        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.3-stable/DAEDALUS-0.1.3-windows-x64.tar.zst",
+        "size": 224901781,
+        "sha256": "38e5815c14f6dd3c688542a4d48f66d3c02745d162c246e223e30e7f97a9820d",
+        "signature": "iO0OpruV8xWO3R+OGjSKty4M35CUPorZL6oHD8NPHbNOjFlhh7HV+AYwtvY5BxZ8duHGbIXvC+FS1N9GeeVpCw=="
       }
     }
   }
