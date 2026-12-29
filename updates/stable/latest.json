@@ -3,18 +3,18 @@
   "app": "daedalus",
   "artifact": "desktop",
   "channel": "stable",
-  "sequence": 4,
+  "sequence": 5,
   "release": {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "rollout_percent": 100,
     "required": false,
-    "notes": "DAEDALUS 0.1.4: rebranded remaining user-facing OpenCode text to DAEDALUS across the app, updater toasts and notifications, plugin copy, and web UI.",
+    "notes": "DAEDALUS 0.1.5: Auto JB presets are now user-created only (legacy auto-seeded presets migrate away); updater toasts fully branded; update checks bypass Network Shield WARP/Tor routing.",
     "targets": {
       "windows-x64-zst": {
-        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.4-stable/DAEDALUS-0.1.4-windows-x64.tar.zst",
-        "size": 224885933,
-        "sha256": "95f8fa27d3186dd89bbc154c4a458a2373c4351b1b723a590a88b4ad6e96553b",
-        "signature": "0PVnYwO/sn6v1UekFCL9Xe5cJumQUphNGUYR21aoyp8JBAPI2B/Kd4BHl1jifS6Z8g7N3ZT19G6AhRp9zrC5AQ=="
+        "url": "https://github.com/2cpe/daedalus-releases/releases/download/daedalus-v0.1.5-stable/DAEDALUS-0.1.5-windows-x64.tar.zst",
+        "size": 224900929,
+        "sha256": "4b0a8e23de3ad70e09a956e83f845a5c397056317e80b75ab121fac3ee01c646",
+        "signature": "u63K9e37RKuiFZHYofyHE/Y90CI9JpkvjHwPvVG4K1IT2Lt6bclYLETdVkiOZ/cofcPMp94oKPBdTI77FuaACA=="
       }
     }
   }
